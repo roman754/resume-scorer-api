@@ -1,0 +1,63 @@
+# Scoring Weights Configuration
+# These weights determine how each criterion type contributes to the final score
+# Total must sum to 1.0
+
+scoring_weights:
+  # Technical skills and tools mentioned in job description
+  technical_skills: 0.35
+  
+  # Years and type of experience required
+  experience: 0.25
+  
+  # Education and certifications
+  education: 0.15
+  
+  # Soft skills and cultural fit indicators
+  soft_skills: 0.15
+  
+  # Additional qualifications (projects, achievements, etc.)
+  achievements: 0.10
+
+# Calibration settings
+calibration:
+  # Maximum acceptable score difference between similar resumes
+  max_variance: 15
+  
+  # Normalization method: "minmax" or "zscore"
+  normalization_method: "minmax"
+  
+  # Enable score smoothing to reduce extreme variations
+  enable_smoothing: true
+  
+  # Smoothing factor (0.0 to 1.0, higher = more smoothing)
+  smoothing_factor: 0.2
+
+# LLM settings
+llm:
+  # Model to use for extraction and scoring
+  model: "gpt-4-turbo-preview"
+  
+  # Temperature for criterion extraction (lower = more deterministic)
+  extraction_temperature: 0.2
+  
+  # Temperature for scoring (lower = more consistent)
+  scoring_temperature: 0.3
+  
+  # Maximum tokens per request
+  max_tokens: 2000
+  
+  # Chunk size for long documents
+  max_chunk_size: 4000
+
+# Document processing
+document_processing:
+  # Maximum file size in MB
+  max_file_size_mb: 10
+  
+  # Supported formats
+  supported_formats:
+    - "pdf"
+    - "txt"
+  
+  # Fallback strategy when PDF parsing fails
+  use_ocr_fallback: false

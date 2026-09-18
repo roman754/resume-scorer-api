@@ -14,9 +14,10 @@ from pydantic import Field
 class Settings(BaseSettings):
     """Application settings loaded from environment variables."""
     
-    # OpenAI Configuration
-    openai_api_key: str = Field(..., env="OPENAI_API_KEY")
-    openai_model: str = Field(default="gpt-4-turbo-preview", env="OPENAI_MODEL")
+    # LLM Configuration (Groq - Free!)
+    groq_api_key: str = Field(..., env="GROQ_API_KEY")
+    llm_model: str = Field(default="mixtral-8x7b-32768", env="LLM_MODEL")
+    llm_provider: str = Field(default="groq", env="LLM_PROVIDER")
     
     # Application Configuration
     app_env: str = Field(default="development", env="APP_ENV")
@@ -76,7 +77,7 @@ class ConfigManager:
     def get_llm_config(self) -> Dict[str, Any]:
         """Get LLM configuration."""
         default_llm = {
-            'model': self.settings.openai_model,
+            'model': self.settings.llm_model,
             'extraction_temperature': 0.2,
             'scoring_temperature': 0.3,
             'max_tokens': self.settings.max_tokens,

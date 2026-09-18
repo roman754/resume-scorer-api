@@ -2,6 +2,7 @@
 Main FastAPI application entry point.
 """
 
+import utils.session
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
@@ -51,9 +52,13 @@ async def startup_event():
     logger.info("=" * 60)
     logger.info(f"Resume Scorer API v{__version__} starting up")
     logger.info(f"Environment: {config_manager.settings.app_env}")
-    logger.info(f"Model: {config_manager.settings.openai_model}")
+    logger.info(f"Model: {config_manager.settings.llm_model}")
+    logger.info(f"LLM Provider: {config_manager.settings.llm_provider}")
     logger.info(f"Log level: {config_manager.settings.log_level}")
     logger.info("=" * 60)
+    logger.info("")
+    logger.info("📚 API Documentation: http://127.0.0.1:8000/docs")
+    logger.info("")
 
 
 @app.on_event("shutdown")

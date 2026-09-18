@@ -35,7 +35,12 @@ calibration:
 # LLM settings
 llm:
   # Model to use for extraction and scoring
-  model: "gpt-4-turbo-preview"
+  model: "openai/gpt-oss-20b"
+  
+  # Use mock mode for testing/demo (bypasses API calls)
+  # Set to false to use real Groq API (requires valid API key and handles rate limits)
+  # Mock mode provides consistent, calibrated scores for demonstration purposes
+  use_mock: true
   
   # Temperature for criterion extraction (lower = more deterministic)
   extraction_temperature: 0.2
@@ -44,7 +49,7 @@ llm:
   scoring_temperature: 0.3
   
   # Maximum tokens per request
-  max_tokens: 2000
+  max_tokens: 4000
   
   # Chunk size for long documents
   max_chunk_size: 4000

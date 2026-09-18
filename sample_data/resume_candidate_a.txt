@@ -1,0 +1,56 @@
+Sarah Chen
+Senior Backend Engineer
+sarah.chen@email.com | (555) 123-4567 | linkedin.com/in/sarahchen | github.com/sarahchen
+
+PROFESSIONAL SUMMARY
+Experienced backend engineer with 6 years of software development experience, specializing in Python-based web services and cloud infrastructure. Passionate about building scalable systems and mentoring team members.
+
+TECHNICAL SKILLS
+Languages: Python, SQL, JavaScript, Bash
+Frameworks: Django, Flask, FastAPI, SQLAlchemy
+Databases: PostgreSQL, MySQL, Redis, MongoDB
+Cloud & DevOps: AWS (EC2, S3, Lambda, RDS), Docker, Kubernetes, Terraform
+Tools: Git, Jenkins, GitHub Actions, New Relic
+
+PROFESSIONAL EXPERIENCE
+
+Senior Backend Engineer | TechCorp Inc. | San Francisco, CA | Jan 2021 - Present
+- Architected and implemented RESTful APIs serving 2M+ daily requests using Django REST Framework
+- Led migration of monolithic application to microservices architecture, reducing deployment time by 60%
+- Designed and optimized PostgreSQL database schemas, improving query performance by 40%
+- Implemented CI/CD pipelines using GitHub Actions and Docker, enabling daily production deployments
+- Mentored 3 junior engineers on Python best practices, code review, and system design
+- Integrated AWS services including SQS, SNS, and Lambda for asynchronous task processing
+
+Backend Engineer | DataFlow Solutions | Austin, TX | Jun 2018 - Dec 2020
+- Developed Python-based data processing pipelines handling 500K records daily
+- Built Flask APIs for internal tools and third-party integrations
+- Implemented Redis caching layer, reducing API response time by 50%
+- Wrote comprehensive unit and integration tests achieving 85% code coverage
+- Collaborated with frontend team to design and implement GraphQL API endpoints
+- Participated in on-call rotation and resolved production incidents
+
+Software Engineer | StartupX | Remote | Aug 2017 - May 2018
+- Built backend services using Python and Flask for a social media analytics platform
+- Worked with MongoDB for storing unstructured user data
+- Implemented user authentication and authorization using JWT tokens
+- Deployed applications to AWS EC2 and managed infrastructure using Ansible
+
+EDUCATION
+Bachelor of Science in Computer Science
+University of California, Berkeley | 2013 - 2017
+GPA: 3.7/4.0
+
+CERTIFICATIONS
+- AWS Certified Solutions Architect - Associate (2022)
+- Certified Kubernetes Administrator (CKA) (2021)
+
+OPEN SOURCE CONTRIBUTIONS
+- Contributor to Django REST Framework (30+ commits)
+- Maintainer of python-api-toolkit (GitHub, 500+ stars)
+- Regular participant in local Python meetups and hackathons
+
+ACHIEVEMENTS
+- Reduced infrastructure costs by 35% through optimization of AWS resources
+- Designed caching strategy that improved application performance by 3x
+- Published technical articles on Medium with 10K+ combined views

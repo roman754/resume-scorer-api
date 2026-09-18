@@ -1,0 +1,39 @@
+Senior Python Backend Engineer
+
+About the Role:
+We are seeking an experienced Senior Python Backend Engineer to join our growing engineering team. You will be responsible for designing and implementing scalable backend services, working with modern cloud infrastructure, and mentoring junior developers.
+
+Required Qualifications:
+- 5+ years of professional software development experience
+- 3+ years of hands-on Python development (Django or Flask)
+- Strong understanding of RESTful API design and microservices architecture
+- Experience with SQL databases (PostgreSQL, MySQL) and ORM frameworks
+- Proficiency with Git version control and CI/CD pipelines
+- Bachelor's degree in Computer Science or related field (or equivalent experience)
+
+Preferred Qualifications:
+- Experience with AWS, GCP, or Azure cloud platforms
+- Knowledge of Docker and Kubernetes for containerization
+- Familiarity with message queues (RabbitMQ, Kafka, SQS)
+- Experience with NoSQL databases (MongoDB, Redis)
+- Understanding of asynchronous programming and task queues (Celery)
+- Experience writing comprehensive unit and integration tests
+
+Technical Skills:
+- Strong problem-solving and debugging skills
+- Understanding of software design patterns and SOLID principles
+- Experience with agile development methodologies
+- Ability to write clean, maintainable, and well-documented code
+
+Soft Skills:
+- Excellent communication skills for cross-functional collaboration
+- Proven ability to mentor and guide junior developers
+- Self-motivated with strong time management skills
+- Comfortable working in a fast-paced startup environment
+
+Nice to Have:
+- Contributions to open-source Python projects
+- Experience with GraphQL APIs
+- Knowledge of infrastructure as code (Terraform, CloudFormation)
+- Background in distributed systems or high-traffic applications
+- Technical blog writing or conference speaking experience

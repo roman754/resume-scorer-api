@@ -1,0 +1,61 @@
+Jessica Wang
+Python Backend Developer
+jessica.wang@email.com | (555) 456-7890 | linkedin.com/in/jessicawang
+
+PROFESSIONAL PROFILE
+Dedicated backend developer with 5 years of software engineering experience. Specialized in building robust APIs and scalable backend systems using Python and modern cloud technologies.
+
+CORE COMPETENCIES
+• Python (Django, Flask)
+• RESTful API Design
+• PostgreSQL, MySQL, Redis
+• AWS Cloud Services
+• Docker & Kubernetes
+• Git, CI/CD, Agile
+
+PROFESSIONAL HISTORY
+
+Backend Developer | FinTech Innovations | New York, NY | Jan 2021 - Present
+- Develop and maintain Django-based backend services for financial applications
+- Build RESTful APIs handling 1.5M requests daily with 99.9% uptime
+- Design PostgreSQL database schemas and optimize complex queries
+- Implement microservices using Docker containers deployed on Kubernetes
+- Set up CI/CD pipelines with GitHub Actions for automated testing and deployment
+- Collaborate with frontend developers to integrate APIs and resolve issues
+- Mentor junior team member on Python coding standards and best practices
+
+Python Developer | DataTech Systems | Boston, MA | May 2019 - Dec 2020
+- Created Flask-based APIs for data analytics platform
+- Integrated AWS services including S3, Lambda, and SQS for data processing
+- Implemented Redis caching to improve API performance by 35%
+- Wrote unit tests using pytest framework with 75% code coverage
+- Used SQLAlchemy ORM with PostgreSQL for data persistence
+- Participated in code reviews and sprint planning sessions
+
+Software Developer | AppWorks | Chicago, IL | Aug 2018 - Apr 2019
+- Built backend features for web applications using Python and Flask
+- Worked with MySQL databases and implemented data migrations
+- Developed RESTful endpoints for mobile app integration
+- Deployed applications to AWS EC2 and configured security groups
+- Collaborated with cross-functional teams in agile environment
+
+EDUCATION
+Bachelor of Science, Computer Science
+University of Illinois at Urbana-Champaign | 2014 - 2018
+GPA: 3.6
+
+TECHNICAL CERTIFICATIONS
+- AWS Certified Developer - Associate (2022)
+- Python Institute PCAP Certification (2020)
+
+ADDITIONAL EXPERIENCE
+- Active contributor to Stack Overflow (reputation: 2,500+)
+- Volunteer mentor at local coding bootcamp
+- Published technical blog posts on Django optimization techniques
+- Regular participant in Python community events
+
+KEY ACHIEVEMENTS
+- Improved system reliability by implementing comprehensive error handling and logging
+- Reduced API response time by 50% through database query optimization
+- Successfully delivered 15+ production features on time over past year
+- Received "Outstanding Performance" award in 2022 annual review

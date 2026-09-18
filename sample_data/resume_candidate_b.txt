@@ -1,0 +1,56 @@
+Michael Rodriguez
+Backend Software Engineer
+michael.rodriguez@email.com | (555) 987-6543 | github.com/mrodriguez
+
+SUMMARY
+Backend software engineer with 5.5 years of experience building scalable web applications using Python. Strong background in API development, database optimization, and cloud infrastructure.
+
+SKILLS
+Programming: Python, SQL, JavaScript
+Web Frameworks: Django, Flask, DRF
+Databases: PostgreSQL, MySQL, Redis
+Cloud Platforms: AWS (EC2, RDS, S3, Lambda), Google Cloud Platform
+DevOps: Docker, Kubernetes, Git, CircleCI
+Other: REST API, Microservices, Agile/Scrum
+
+WORK EXPERIENCE
+
+Backend Engineer | CloudServe Technologies | Seattle, WA | Mar 2020 - Present
+- Design and develop RESTful APIs using Django and Django REST Framework
+- Implement microservices architecture using Docker and Kubernetes on AWS
+- Optimize PostgreSQL queries and database indexes, improving response times by 45%
+- Build asynchronous task processing using Celery and RabbitMQ
+- Write unit tests and integration tests using pytest, maintaining 80%+ coverage
+- Mentor two junior developers through code reviews and pair programming sessions
+- Deploy applications using CI/CD pipelines with CircleCI and AWS CodeDeploy
+
+Software Engineer | WebApp Solutions | Portland, OR | Jul 2018 - Feb 2020
+- Developed backend services in Python using Flask framework
+- Integrated third-party APIs and payment processing systems (Stripe, PayPal)
+- Implemented caching strategies with Redis to reduce database load
+- Created RESTful endpoints for mobile and web applications
+- Worked with MySQL databases and SQLAlchemy ORM
+- Participated in agile sprints and daily standups
+
+Junior Software Engineer | InnovateTech | Remote | Jun 2017 - Jun 2018
+- Built web applications using Python and Flask
+- Worked with MongoDB for document storage
+- Implemented user authentication and session management
+- Deployed applications to AWS EC2 instances
+- Collaborated with QA team to resolve bugs and improve code quality
+
+EDUCATION
+B.S. in Computer Science
+Oregon State University | 2013 - 2017
+Dean's List: 6 semesters
+
+PROFESSIONAL DEVELOPMENT
+- AWS Solutions Architect Associate Certification (2021)
+- Completed "Microservices with Python" course on Udemy
+- Regular attendee at PyCon and local Python user groups
+
+PROJECTS & ACHIEVEMENTS
+- Led migration project that reduced API latency by 40%
+- Implemented monitoring and alerting system using Prometheus and Grafana
+- Contributed to internal Python libraries used across engineering teams
+- Automated deployment processes, reducing release time from 2 hours to 15 minutes
